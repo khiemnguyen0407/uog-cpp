@@ -69,3 +69,6 @@ assignments/assignment-02/src/data/mnist_mini.csv
 assignments/assignment-02/src/data/mnist_micro.csv
 
 exam/*
+
+/assignments/
+/exam-preparation/

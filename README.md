@@ -172,7 +172,7 @@ The `.html` file next to each PDF is the same document as a web page; download i
 
 Next to its chapter folders, each section folder has a `lecture-notes/` folder: `lecture_notes_0N.html` and `.pdf`, built from `lecture_notes_0N.qmd`, which pulls in one `_XX-*.qmd` file per chapter. The notes take their code listings and figures straight from the chapter folders.
 
-## Assignments and exam preparation
+<!-- ## Assignments and exam preparation
 
 Assignments 01 and 02 are assessed and count 25% each. The paper exam is the other 50%. Chapter 00 and Moodle have the details.
 
@@ -182,7 +182,7 @@ Assignments 01 and 02 are assessed and count 25% each. The paper exam is the oth
 | [`assignments/assignment-02`](assignments/assignment-02) | **Assignment 02: machine learning in C++.** Implement linear and logistic regression as a header-only C++ library modelled on scikit-learn, working up to classifying handwritten digits. Read the five parts in order, from `01-description` to `05-header-only-library`. `data/` holds the datasets, `src/` the Python reference code, and `project/` an example header-only library. The MNIST files are too large for the repository: `src/generate_mnist_csv.py` creates them (it needs pandas and scikit-learn). |
 | [`assignments/assignment-03`](assignments/assignment-03) | **Assignment 01 resit.** A `Polynomial` class modelled on NumPy's `poly1d`, built in three steps starting from a generative-AI baseline. |
 | [`assignments/formative`](assignments/formative) | **Formative assignment**, not marked: practice classes for complex numbers, fractions, matrices and polynomials. |
-| [`exam-preparation`](exam-preparation) | The mock exam with worked answers (`mock.html`), the C++ code for its questions and answers (`cpp/`), and answers to students' questions (`q_and_a.html`). The paper exam has three questions: C++ theory (30 marks), writing C++ code (40) and a UML class diagram (30). |
+| [`exam-preparation`](exam-preparation) | The mock exam with worked answers (`mock.html`), the C++ code for its questions and answers (`cpp/`), and answers to students' questions (`q_and_a.html`). The paper exam has three questions: C++ theory (30 marks), writing C++ code (40) and a UML class diagram (30). | -->
 
 ## Other folders
 
